@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Abid Afridi | Chemical Engineering Ph.D. Candidate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero .subtitle {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      max-width: 720px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.15rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: #fff;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 2.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    section h2 {
+      font-size: 1.35rem;
+      margin-bottom: 1.1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--bg);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      background: #eff6ff;
+      color: #1e40af;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .item {
+      margin-bottom: 1.25rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .item-date {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+
+    .item-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      color: var(--muted);
+    }
+
+    ul li {
+      margin-bottom: 0.4rem;
+    }
+
+    ol.pubs {
+      padding-left: 1.35rem;
+      color: var(--muted);
+    }
+
+    ol.pubs li {
+      margin-bottom: 0.9rem;
+    }
+
+    ol.pubs strong {
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 2rem 1rem 3rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero, section {
+        padding: 1.5rem;
+      }
+      nav a {
+        margin-left: 0;
+        margin-right: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">Md Abid Afridi</a>
+      <nav>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#awards">Awards</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Md Abid Afridi</h1>
+      <div class="subtitle">Ph.D. Candidate in Chemical Engineering · Texas Tech University</div>
+      <p>
+        I am a doctoral researcher in the Biomaterials and Surface Bioengineering Laboratory (Dr. Wei Li's group) at Texas Tech University. My work focuses on bacterial capture using coated hollow glass microspheres, layer-by-layer surface fabrication, biocompatible composite films for solar-driven atmospheric water harvesting, and antimicrobial biomaterials.
+      </p>
+      <div class="btn-group">
+        <a href="https://scholar.google.com/citations?user=J168MigAAAAJ&hl=en" target="_blank" rel="noopener" class="btn btn-primary">Google Scholar</a>
+        <a href="mailto:mdafridi@ttu.edu" class="btn btn-outline">Email Me</a>
+        <a href="CV.pdf" target="_blank" class="btn btn-outline">Download CV (PDF)</a>
+      </div>
+    </div>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <div class="tags">
+        <span class="tag">Biomaterials</span>
+        <span class="tag">Surface Bioengineering</span>
+        <span class="tag">Bacterial Capture &amp; Biosensing</span>
+        <span class="tag">Layer-by-Layer Fabrication</span>
+        <span class="tag">Hydrogels &amp; Composite Films</span>
+        <span class="tag">Wound Healing</span>
+        <span class="tag">Lab-on-a-Chip</span>
+        <span class="tag">Atmospheric Water Harvesting</span>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Graduate Research Assistant — Texas Tech University</span>
+          <span class="item-date">Nov 2023 – Present</span>
+        </div>
+        <div class="item-sub">Biomaterials and Surface Bioengineering Laboratory (Advisor: Dr. Wei Li) · Lubbock, TX</div>
+        <ul>
+          <li>Developing bacterial capture platforms (including <em>Salmonella</em>) using coated AGMS hollow glass microspheres and layer-by-layer fabrication.</li>
+          <li>Fabricating and characterizing biocompatible Wood Ear/LiCl composite films for solar-driven atmospheric water harvesting and oxygen barrier applications.</li>
+          <li>Evaluating broad-spectrum antimicrobial efficacy of organo-selenium-incorporated urinary catheters relative to zwitterionic surface catheters.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Graduate Teaching Assistant — Texas Tech University</span>
+          <span class="item-date">Aug 2023 – May 2024</span>
+        </div>
+        <div class="item-sub">Department of Chemical Engineering · Lubbock, TX</div>
+        <ul>
+          <li>Supported undergraduate chemical engineering courses through lab supervision, grading, and student mentoring.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <ol class="pubs">
+        <li>
+          <strong>Md Abid Afridi</strong>, M. N. H. Kashem, F. Afnan, R. Joshi, M. N. I. S. Nayan, S. Nam, W. Li.
+          "From Fungus to Water: A Low-Cost Biocompatible Composite Film for Solar-Driven Atmospheric Water Harvesting."
+          <em>Langmuir</em>, 42(38), 28094–28104 (2026).
+        </li>
+        <li>
+          H. May, <strong>Md Abid Afridi</strong>, P. L. Tran, H. Seo, E. Tran, W. Li, T. W. Reid, W. T. W. de Riese.
+          "A Comprehensive In Vitro Assessment of Broad-Spectrum Antimicrobial Efficacy of Organo-Selenium-Incorporated Urinary Catheter in Comparison to a Zwitterionic Surface Catheter."
+          <em>Antibiotics</em>, 15(6), 574 (2026).
+        </li>
+        <li>
+          M. R. H. Roni, <strong>Md Abid Afridi</strong>.
+          "Incorporating Health Impacts into the Circular Economy: A Comprehensive Assessment of Worker and Consumer Safety in the Plastic Production and Recycling Industries."
+          <em>Engineering Proceedings</em>, 56(1), 250 (2023).
+        </li>
+      </ol>
+      <p style="font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem;">
+        Additional manuscripts under preparation. See <a href="https://scholar.google.com/citations?user=J168MigAAAAJ&hl=en" target="_blank" rel="noopener" style="color: var(--accent);">Google Scholar</a> for updates.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Ph.D. Candidate in Chemical Engineering — Texas Tech University</span>
+          <span class="item-date">Aug 2023 – May 2029 (Exp.)</span>
+        </div>
+        <div class="item-sub">Lubbock, TX · Advisor: Dr. Wei Li</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>B.Sc. in Chemical Engineering — Bangladesh University of Engineering &amp; Technology (BUET)</span>
+          <span class="item-date">Feb 2017 – May 2022</span>
+        </div>
+        <div class="item-sub">Dhaka, Bangladesh</div>
+      </div>
+    </section>
+
+    <section id="awards">
+      <h2>Honors &amp; Awards</h2>
+      <ul>
+        <li><strong>Distinguished Graduate Student Assistantship (DGSA)</strong>, Texas Tech University (2023 – Present)</li>
+        <li><strong>9th Place</strong>, Bangladesh Physics Olympiad, Dhaka</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p style="color: var(--muted);">
+        <strong>Academic Email:</strong> <a href="mailto:mdafridi@ttu.edu" style="color: var(--accent);">mdafridi@ttu.edu</a><br />
+        <strong>Personal Email:</strong> <a href="mailto:mdabidafridi@gmail.com" style="color: var(--accent);">mdabidafridi@gmail.com</a><br />
+        <strong>Location:</strong> Department of Chemical Engineering, Texas Tech University, Lubbock, TX
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Md Abid Afridi. Hosted on GitHub Pages.
+  </footer>
+
+</body>
+</html>
